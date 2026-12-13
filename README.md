@@ -4,7 +4,7 @@
 
 # Febriyansyah
 
-**Presales Consultant — IT Infrastructure & Cybersecurity · MTI Data Science Candidate**
+**IT Infrastructure, Cybersecurity & IT Governance | Presales & Solution Advisory | Banking & Financial Services**
 
 *Bridging business needs with secure, data-driven technology.*
 
